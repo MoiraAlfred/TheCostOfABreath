@@ -1,6 +1,4 @@
-# THE COST OF A BREATH
-
-### Comprehending the consequences of smoking through data.
+## THE COST OF A BREATH : Comprehend The Consequences Of Smoking Through Data
 
 
 <p align="center">
