@@ -1,6 +1,6 @@
 # THE COST OF A BREATH
 
-### Predictive Analytics of Smoking and Human Health
+### Predictive Analytics of Smoking and Human Health : Understanding the consequences of smoking through data
 
 <h1 align="center">THE COST OF A BREATH</h1>
 
@@ -8,14 +8,6 @@
   <img src="images/silent_damage.jpg" width="32%">
   <img src="images/beyond_the_smoke.jpg" width="32%">
   <img src="images/turning_point.png" width="32%">
-</p>
-
-<h3 align="center">
-Predictive Analytics of Smoking and Human Health
-</h3>
-
-<p align="center">
-  <i>Understanding the consequences of smoking through data.</i>
 </p>
 
 ---
