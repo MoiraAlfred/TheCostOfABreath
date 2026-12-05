@@ -8,20 +8,26 @@
 
 ---
 
-## 01. Project Overview
+**The Cost of a Breath** is a healthcare analytics and data science
+project exploring the relationship between cigarette smoking,
+human health and longevity through descriptive analytics,
+predictive modelling and interactive data visualization.
 
-The Cost of a Breath is a healthcare analytics and data science
-project that investigates the relationship between cigarette
-smoking and human health outcomes through descriptive analytics,
-predictive machine learning and interactive data visualization.
+Using publicly accessible medical research datasets, Python
+and Microsoft Power BI, the project aims to investigate health
+complications associated with smoking, estimate future health
+risks, uncover influential risk factors and explore the potential
+health benefits of smoking cessation.
 
-The project combines publicly available medical research datasets,
-Python and Microsoft Power BI to transform complex health
-information into accessible, scientifically supported insights.
+By combining machine learning, survival analysis and explainable
+AI with creative visual storytelling, the project seeks to bridge
+the gap between complex medical research and public understanding,
+making the consequences of smoking measurable, interpretable
+and accessible
 
 ---
 
-## 02. Problem Statement
+## Problem Statement
 
 Traditional smoking awareness materials predominantly communicate
 general health risks without demonstrating how smoking intensity,
