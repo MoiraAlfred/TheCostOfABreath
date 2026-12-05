@@ -1,6 +1,6 @@
 <h1 align="center">THE COST OF A BREATH</h1>
 
-<h3 align="center">Predictive Analytics of Smoking and Human Health</h3>
+<h3 align="center">Comprehending the consequences of smoking through data and predictive analytics.</h3>
 
 <p align="center">
   <img src="images/github_banner.png" width="100%" alt="The Cost of a Breath">
