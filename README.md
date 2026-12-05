@@ -1,10 +1,9 @@
-## THE COST OF A BREATH : Comprehend The Consequences Of Smoking Through Data
+<h1 align="center">THE COST OF A BREATH</h1>
 
+<h3 align="center">Predictive Analytics of Smoking and Human Health</h3>
 
 <p align="center">
-  <img src="images/silent_damage.jpg" width="32%">
-  <img src="images/beyond_the_smoke.jpg" width="32%">
-  <img src="images/turning_point.png" width="32%">
+  <img src="images/github_banner.png" width="100%" alt="The Cost of a Breath">
 </p>
 
 ---
